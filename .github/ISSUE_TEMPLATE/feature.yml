@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a new check or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: What store page mistake would this check catch?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed check
+      description: File names to look for, recommended sizes/limits, and a link to the Steamworks documentation if applicable.

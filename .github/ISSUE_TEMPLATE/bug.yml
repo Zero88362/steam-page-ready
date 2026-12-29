@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a problem with steam-page-ready
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: The command you ran and the relevant file names/sizes (no need to upload your actual artwork).
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: steam-page-ready and Node.js versions
+      placeholder: "0.1.0 / Node 20.11"

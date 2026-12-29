@@ -1,0 +1,42 @@
+{
+  "author": "Henry Singe (Lagrange Studio)",
+  "bin": {
+    "steam-page-ready": "src/cli.js"
+  },
+  "bugs": {
+    "url": "https://github.com/Zero88362/steam-page-ready/issues"
+  },
+  "description": "Zero-dependency CLI that audits a folder of Steam store page assets (capsules, screenshots, trailer, copy, tags) and scores its readiness.",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://github.com/Zero88362/steam-page-ready#readme",
+  "keywords": [
+    "steam",
+    "steamworks",
+    "gamedev",
+    "indie-game",
+    "store-page",
+    "capsule",
+    "audit",
+    "cli"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "steam-page-ready",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zero88362/steam-page-ready.git"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "version": "0.1.0"
+}
